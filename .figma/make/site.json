@@ -1,0 +1,10 @@
+{
+  "description": "Discover movies and shows from other viewers, then create and share your own picks and watchlists.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
