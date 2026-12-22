@@ -20,6 +20,7 @@
 [![Contributing](https://img.shields.io/badge/contributions-welcome-orange)](CONTRIBUTING.md)
 [![Code of Conduct](https://img.shields.io/badge/code_of_conduct-required-red)](CODE_OF_CONDUCT.md)
 [![Security Policy](https://img.shields.io/badge/security-policy-blueviolet)](SECURITY.md)
+[![Coverage](https://img.shields.io/badge/coverage-56%25-yellow)](./vitest.config.ts) <!-- yyc3:coverage-badge -->
 
 Reelroom 是一个「观看 + 创作」流媒体原型：Discover/Movies/Shows/Watchlist 四栏浏览内置演示目录（含 Blender 基金会 CC BY 3.0 开源影片 Sintel 与本地 mp4/webp 媒体），My Studio 提供电影/剧集项目草稿——概念、分场笔记与本地视频试看（blob URL）。React 19 + Vite 8 + Tailwind CSS 4。Developed by **YYC³ Team** · YYC³ (YanYuCloudCube™).
 
